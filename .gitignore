@@ -1,0 +1,13 @@
+.venv/
+.runtime/
+.local/
+figures/
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+*.npz
+*.pt
+*.log
+.venv-gpu/
