@@ -1,6 +1,6 @@
 # MMView
 
-Companion code for **Multiview Ensembles Expand the Cost–Accuracy Front of Multimodal Tabular Learning**.
+Companion code for [**Mixing Beats Cross-Fitting: Multiview Ensembles for Multimodal Tabular Learning**](https://arxiv.org/pdf/2612.40043).
 
 MMView assigns eight views of a multimodal table to members of a tabular ensemble.
 The first K views use independently fine-tuned LoRA adapters. The other views use
